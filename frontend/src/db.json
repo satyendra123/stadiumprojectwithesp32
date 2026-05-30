@@ -1,0 +1,22 @@
+{
+  "gates": [
+    {
+      "id": 1,
+      "pavilion": "South Pavilion",
+      "gateName": "Gate A",
+      "gateCode": "GA01",
+      "totalSeats": 500,
+      "gateDescription": "Main entrance for south pavilion",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "pavilion": "North Pavilion",
+      "gateName": "Gate B",
+      "gateCode": "NB02",
+      "totalSeats": 300,
+      "gateDescription": "Entrance for north pavilion",
+      "status": "Inactive"
+    }
+  ]
+}

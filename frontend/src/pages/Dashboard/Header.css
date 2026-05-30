@@ -1,0 +1,10 @@
+@media (max-width: 768px) {
+    .adminlogo1{
+        width: 120px;
+    }
+}
+@media (max-width: 768px) {
+    .adminlogo{
+        margin-top: -10px;
+    }
+}

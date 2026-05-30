@@ -1,0 +1,46 @@
+.dynamic-height-card {
+    min-height: 70vh;
+    border-radius: 2px solid red; /* Minimum height for larger devices */
+  }
+  
+  /* Media query for smaller devices */
+  @media (max-width: 768px) {
+    .dynamic-height-card {
+      min-height: auto; /* Allow card to grow based on content */
+      height: auto; /* Ensure it fits content */
+    }
+  }
+  /* Addacrred_card.css */
+
+/* For screens smaller than 576px */
+@media (max-width: 576px) {
+    .card {
+      padding: 15px; /* Add padding inside the card */
+    }
+  
+    .card .form-control,
+    .card .form-select {
+      width: 100%; /* Make form controls full width */
+    }
+  
+    .card .btn {
+      width: 100%; /* Make buttons full width */
+      margin-bottom: 10px; /* Add some spacing between buttons */
+    }
+  
+    .card .d-flex {
+      flex-direction: column; /* Stack buttons vertically */
+    }
+  
+    .card .form-group {
+      margin-bottom: 1rem; /* Adjust spacing between form groups */
+    }
+  
+    /* Adjust margin for the form itself */
+    .card form {
+      margin-left: 0;
+      margin-right: 0;
+    }
+  }
+  
+  

@@ -1,0 +1,79 @@
+{
+  "name": "react-side-bar",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@craco/craco": "^7.1.0",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@fortawesome/fontawesome-free": "^6.5.1",
+    "@fortawesome/fontawesome-svg-core": "^6.5.2",
+    "@fortawesome/free-brands-svg-icons": "^6.5.2",
+    "@fortawesome/free-solid-svg-icons": "^6.5.2",
+    "@fortawesome/react-fontawesome": "^0.2.2",
+    "@material-ui/icons": "^4.11.3",
+    "@mui/icons-material": "^6.4.5",
+    "@mui/material": "^6.3.1",
+    "@popperjs/core": "^2.11.8",
+    "@react-pdf/renderer": "^3.1.12",
+    "@syncfusion/ej2-base": "^24.1.42",
+    "@syncfusion/ej2-react-charts": "^24.1.45",
+    "@testing-library/jest-dom": "^5.16.1",
+    "@testing-library/react": "^12.1.2",
+    "@testing-library/user-event": "^13.5.0",
+    "apexcharts": "^3.50.0",
+    "axios": "^1.6.8",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "canvas": "^2.11.2",
+    "chart.js": "^4.4.3",
+    "file-saver": "^2.0.5",
+    "framer-motion": "^6.2.3",
+    "json-server": "^1.0.0-beta.3",
+    "jspdf": "^2.5.2",
+    "jspdf-autotable": "^3.8.4",
+    "react": "^17.0.2",
+    "react-apexcharts": "^1.4.1",
+    "react-bootstrap": "^2.10.2",
+    "react-chartjs-2": "^5.2.0",
+    "react-circular-progressbar": "^2.1.0",
+    "react-datepicker": "^6.9.0",
+    "react-datetime": "^3.2.0",
+    "react-dom": "^17.0.2",
+    "react-export-table-to-excel": "^1.0.6",
+    "react-icons": "^4.10.1",
+    "react-router-dom": "^6.23.1",
+    "react-scripts": "^5.0.1",
+    "react-svg": "^16.1.29",
+    "reactstrap": "^9.2.2",
+    "recharts": "^2.12.7",
+    "styled-components": "^6.1.11",
+    "sweetalert2": "^11.17.2",
+    "web-vitals": "^2.1.4",
+    "xlsx": "^0.17.5"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+.mnc{
+    display: flex;
+}
+.xx{
+    margin-left: 20px;
+    color: red;
+}
+.con{
+    background-color:white;
+    height: 270px;
+}
+.bt{
+    margin-top: 20px;
+    margin-left: 30px;
+    color: white;
+    background-color: #0B5ED7;
+    border: none;
+}
+.rp{
+    display: flex;
+}
+.dtm{
+    margin-left: 20px;
+    width: 97%;
+}

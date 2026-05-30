@@ -1,0 +1,27 @@
+/* Default styling */
+.housyslogo img {
+    display: block;
+  }
+  
+  /* Media query for medium devices (max-width: 992px) */
+  @media (max-width: 992px) {
+    .housyslogo img {
+      display: none;
+    }
+  }
+  
+  /* Media query for small devices (max-width: 768px) */
+  @media (max-width: 768px) {
+    .housyslogo img {
+      display: none;
+    }
+  }
+
+  /* Media query for screens between 993px and 1015px */
+@media (min-width: 993px) and (max-width: 1035px) {
+    .housyslogo img {
+      display: none;
+    }
+  }
+
+

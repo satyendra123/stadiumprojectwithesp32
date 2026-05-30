@@ -1,0 +1,32 @@
+/* Ensure the table scrolls horizontally */
+.table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch; /* Enables smooth scrolling on iOS */
+}
+
+/* Optional: Fix the table header while scrolling */
+.table-wrapper thead {
+  position: sticky;
+  top: 0;
+  background-color: #343a40; /* Optional: to match the dark header background */
+  z-index: 1; /* Keeps the header on top while scrolling */
+}
+
+/* Responsive header content */
+.table th, .table td {
+  white-space: nowrap; /* Prevents wrapping of content */
+  text-align: center; /* Centers the text in header and cells */
+}
+
+/* For small devices, allow wrapping */
+@media (max-width: 430px) {
+  .table th, .table td {
+    white-space: normal; /* Allows wrapping for smaller screens */
+    font-size: 8px; /* Adjust font size for better readability */
+    padding: 80px; /* Adjust padding to save space */
+  }
+  
+  .table th {
+    width: 100px; /* Emphasize headers on smaller screens */
+  }
+}
