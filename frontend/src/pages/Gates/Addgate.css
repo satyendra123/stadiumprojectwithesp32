@@ -1,0 +1,13 @@
+/* Addgate.css */
+.dynamic-height-card {
+    min-height: 70vh; /* Minimum height for larger devices */
+  }
+  
+  /* Media query for smaller devices */
+  @media (max-width: 768px) {
+    .dynamic-height-card {
+      min-height: auto; /* Allow card to grow based on content */
+      height: auto; /* Ensure it fits content */
+    }
+  }
+  

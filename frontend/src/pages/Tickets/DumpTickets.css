@@ -1,0 +1,28 @@
+.match-card {
+    height: 630px;
+  }
+  
+  @media (max-width: 768px) {
+    .match-card {
+      min-height: 600px; /* Adjust this value as needed */
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .match-card {
+      min-height: 500px; /* Adjust this value as needed */
+    }
+  }
+  @media (min-width: 768px) and (max-width: 992px) {
+    .match-card {
+      min-height: 500px; /* Adjust this value as needed */
+    }
+  }
+  .responsive-hr hr {
+    width: 100%;
+    max-width: 95%; /* Adjust this value as needed */
+    margin: 0 auto;
+   margin-bottom: 5px;
+  }
+  
+  

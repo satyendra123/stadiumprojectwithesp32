@@ -1,0 +1,49 @@
+img {
+  object-fit: contain;
+  background: #f0f0f0;
+  border-radius: 4px;
+  margin: 0 5px;
+}
+.match-card {
+    height: 630px;
+  }
+  
+  @media (max-width: 768px) {
+    .match-card {
+      min-height: 1200px; /* Adjust this value as needed */
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .match-card {
+      min-height: 1200px; /* Adjust this value as needed */
+    }
+  }
+  @media (min-width: 768px) and (max-width: 992px) {
+    .match-card {
+      min-height: 800px; /* Adjust this value as needed */.match-card {
+        height: 630px;
+      }
+      
+      @media (max-width: 768px) {
+        .match-card {
+          min-height: 1200px; /* Adjust this value as needed */
+        }
+      }
+      
+      @media (max-width: 576px) {
+        .match-card {
+          min-height: 1200px; /* Adjust this value as needed */
+        }
+      }
+      @media (min-width: 768px) and (max-width: 992px) {
+        .match-card {
+          min-height: 800px; /* Adjust this value as needed */
+        }
+      }
+      .edit_delete{
+       cursor: pointer;
+         }
+    }
+  }
+  

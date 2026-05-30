@@ -1,0 +1,255 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.link_text,
+.subroute_text {
+  color: black;
+  /* You can add more styles if needed */
+}
+.icon-dashboard{
+  margin-left: 15px;
+  }
+  .bars{
+    margin-left: 15px;
+  }
+.main-container {
+  display: flex;
+  overflow-y: auto;
+  background-color: #F5F5F7;
+  /* height: 100%; */
+  /* background-color: #DCE9F2; */
+}
+main {
+  padding: 10px;
+  width: -webkit-fill-available;
+}
+.title {
+  font-size: 3rem;
+  display: grid;
+  place-items: center;
+}
+/* Sidebar */
+
+.top_section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 10px;
+}
+.logo {
+  font-size: 18px;
+  line-height: 0;
+}
+.bars {
+  width: 30px;
+}
+.hide {
+  display: none;
+}
+.search {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  height: 30px;
+  padding: 10px;
+}
+.search input {
+  border: none;
+  margin-left: 10px;
+  border-radius: 5px;
+  background: rgb(238, 238, 238);
+  color: white;
+}
+.routes {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.link {
+  text-decoration: none; 
+  display: flex;
+  color: white;
+  gap: 10px;
+  padding: 5px 10px;
+  border-right: 4px solid transparent;
+  transition: 0.2s cubic-bezier(0.6, -0.28, 0.735, 0.045);
+}
+.link:hover {
+  border-right: 4px solid white;
+ 
+  /* background: rgb(46, 45, 89); */
+  transition: 0.2s cubic-bezier(0.6, -0.28, 0.735, 0.045);
+}
+.active {
+  border-right: 4px solid white;
+  /* background: rgb(89, 45, 76); */
+}
+.link_text {
+  white-space: nowrap;
+  font-size: 15px;
+}
+.menu {
+  display: flex;
+  color: white;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-right: 4px solid transparent;
+  transition: 0.2s cubic-bezier(0.6, -0.28, 0.735, 0.045);
+  justify-content: space-between;
+}
+.menu_item {
+  display: flex;
+  gap: 10px;
+}
+.menu_container {
+  display: flex;
+  flex-direction: column;
+}
+.menu_container .link {
+  padding-left: 20px;
+  border-bottom: #fff 0.5px solid;
+  cursor: pointer;
+}
+.card-body{
+  /* width: 290px; */
+  text-align: center;
+  height:150px;
+}
+iframe#webpack-dev-server-client-overlay{display:none!important}
+
+/* styles.css */
+.dropdown-icon {
+  color: black;
+}
+/* styles.css */
+.sidebar {
+  transition: width 0.5s;
+  background: white;
+  /* background: #F1F4F9; */
+  color: white;
+  height: 1130px;
+ /* position: fixed; */
+}
+.sidebar-open {
+  width: 330px;
+  height: 1460px;
+ 
+}
+
+.sidebar-closed {
+  width: 70px;
+  height: 1180px;
+}
+.vbn{
+  margin-right: 860px;
+}
+.btn-view-report {
+  cursor: pointer; /* Change cursor to pointer */
+}
+
+.btn-view-report:hover {
+  cursor: pointer; /* Change cursor to pointer on hover */
+}
+/* Media query for screens with a maximum width of 430 pixels (typical for mobile devices) */
+@media only screen and (max-width: 768px) {
+  .sidebar {
+    width: 35px;
+     /* Sidebar width for mobile screens */
+  }
+  .sidebar-open {
+    width: 265px;
+    
+    height: 2210px;
+  }
+  .sidebar-closed {
+    width: 45px;
+    height: 2380px;
+  }
+}
+.svg-menu, .csv-menu {
+  display: none; /* This will hide both SVG and CSV menu items */
+}
+
+@media (max-width: 768px) {
+  .circle {
+    width: 100px; /* Adjust as needed */
+    height: 100px; /* Adjust as needed */
+  }
+}
+/* Add this CSS to your styles */
+/* Add this CSS to your styles */
+.icon-text-padding {
+  display: flex;
+  align-items: center;
+}
+
+.icon-text-padding .icon {
+
+  margin-right: 29px;
+  padding-bottom: 8px; /* Adjust the padding as needed */
+}
+@media only screen and (max-width: 435px) {
+ .adminlogo{
+  font-size: 15px;
+  
+}
+}
+
+.icon-shift-left {
+  transform: translateX(-21px);
+  transition: transform 0.5s;
+}
+
+@media (min-width: 0px) and (max-width: 576px) {
+  /* Your styles here */
+  .sidebar-closed {
+    
+    width: 70px;
+    height: 3266px; /* Set height to 100% to match the parent container */
+   
+  }
+  
+  .sidebar-open {
+    width: 330px;
+    height: 3266px; /* Set height to 100% to match the parent container */
+  }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+  /* Your styles here */
+  .sidebar-closed {
+    
+    width: 70px;
+    height: 3120px; /* Set height to 100% to match the parent container */
+   
+  }
+  
+  .sidebar-open {
+    width: 330px;
+    height: 3120px; /* Set height to 100% to match the parent container */
+  }
+}
+@media (min-width: 768px) and (max-width: 992px) {
+  /* Your styles here */
+  .sidebar-closed {
+    
+    width: 70px;
+    height: 2330px; /* Set height to 100% to match the parent container */
+   
+  }
+  
+  .sidebar-open {
+    width: 330px;
+    height: 2330px; /* Set height to 100% to match the parent container */
+  }
+}
+
+
+
+
+

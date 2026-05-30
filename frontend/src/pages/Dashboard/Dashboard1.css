@@ -1,0 +1,312 @@
+
+/* total capacity card*/
+.total-capacity-card {
+  border-radius: 8px; /* Optional: Rounded corners */
+  height: 500px; /* Retaining the height from the previous version */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.custom-dot-color {
+  color: #343A40;
+}
+
+.card {
+  height: 100%; /* Let the card fill its parent's height */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.gate1{
+  padding-left: 5px;
+}
+
+  .card-scanned-tickets {
+    position: relative;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .chart-container {
+    margin-top: 15px;
+    height: 150px;
+  }
+  
+  .chart-container canvas {
+    width: 100%;
+    height: 100%;
+  }
+ 
+  .custom-progressbar .CircularProgressbar-trail {
+    stroke-width: 6px !important; /* Adjust this value to decrease the unfilled area's width */
+  }
+
+  .card-total-capacity {
+    background-color: #FFFFFF !important; /* Light blue for Total Capacity */
+    border: 5px solid white !important;
+  }
+  
+  .card-scanned-tickets {
+    background-color: #FFFFFF !important; /* Light blue for Total Capacity */
+    border: 5px solid white !important;
+  }
+  
+  .card-unknown-tickets {
+    background-color: #FFFFFF !important; /* Light blue for Total Capacity */
+    border: 5px solid white !important;
+  }
+  
+  .card-already-used {
+    background-color: #FFFFFF !important; /* Light blue for Total Capacity */
+    border: 5px solid white !important;
+    min-height: 230px;
+  }
+  
+  .card-local-card {
+    background-color: #FFFFFF !important; /* Light blue for Total Capacity */
+    border: 5px solid white !important;
+  }
+  
+  .card-central-card {
+    background-color: #FFFFFF !important; /* Light blue for Total Capacity */
+    border: 5px solid white !important;
+  }
+  
+  .card-free-device {
+    background-color: #FFFFFF !important; /* Light blue for Total Capacity */
+    border: 5px solid white !important;
+  }
+
+  .card-free-device {
+    height: auto; /* Allows the content to determine the height */
+    max-height: 480px; /* Adjust as needed to reduce the height */
+    overflow-y: auto; /* Adds scroll if the content overflows */
+  }
+  
+  .card {
+    border-radius: 8px;
+    border: none;
+  }
+  
+  .card-title {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 0;
+  }
+  
+  .status-section {
+    background-color: #d4f8d4;
+    border-radius: 8px;
+    padding: 2.1rem;
+  }
+  
+  .status-circle {
+    width: 20px;
+    height: 20px;
+    background-color: #00c853; /* Green color for the circle */
+    border-radius: 50%;
+    
+    position: relative;
+  }
+  
+  .status-circle::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    background-color: #b2ffb2;
+    border-radius: 50%;
+    z-index: -1;
+  }
+  
+  .recent-alerts-title {
+    font-size: 0.9rem;
+    font-weight: bold;
+  }
+  
+  .alert-item {
+    font-size: 0.85rem;
+    padding: 0.5rem 0;
+    border-top: 1px solid #ddd;
+  }
+  
+  .alert-item:first-child {
+    border-top: none;
+  }
+  
+  .outer-circle {
+    width:50px; /* Adjust size */
+    height:40px; /* Adjust size */
+    border-radius: 50%;
+    background-color: #8CE99A; /* Adjust color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .status-circle {
+    width: 20px; /* Adjust size */
+    height: 20px; /* Adjust size */
+    border-radius: 50%;
+    background-color: #51CF66; /* Adjust color */
+  }
+  .outer-circle1 {
+    width:45px; /* Adjust size */
+    height:45px; /* Adjust size */
+    border-radius: 50%;
+    background-color: #F5F5F5; /* Adjust color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .CircularProgressbar{
+    /* border: 2px solid red !important; */
+    width: 100%;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  .chart-container {
+     /* Prevent content overflow */
+  }
+  
+
+
+  .chart-container1 {
+    height: auto;
+    margin-top: 0;
+    overflow-x: auto;
+  }
+  
+  @media (max-width: 576px) {
+    .chart-container {
+      
+      overflow-x: auto; /* Allow dynamic height adjustment */
+      margin-top: 0; /* Adjust margin for smaller screens */
+    }
+  
+    .card {
+      padding: 1rem; /* Adjust padding for smaller screens */
+    }
+  }
+
+  @media (min-width: 576px) and (max-width: 768px) {
+    .chart-container {
+      height: auto;
+      overflow-x: auto; /* Allow dynamic height adjustment */
+      margin-top: 0; /* Adjust margin for smaller screens */
+    }
+  }
+
+
+
+  @media (min-width: 768px) and (max-width: 992px) {
+    .chart-container {
+      height: auto;
+      overflow-x: auto; /* Allow dynamic height adjustment */
+      margin-top: 0; /* Adjust margin for smaller screens */
+    }
+  }
+   @media screen and (max-width: 576px) {
+    .CircularProgressbar{
+      /* border: 2px solid red !important; */
+      width: 65%;
+      text-align: center;
+    }
+  } 
+
+
+  @media screen and (max-width: 370px) {
+    .adminlogo{
+      font-size: 10px !important;
+      margin-top: -15px;
+    }
+    .dropdown-toggle{
+      margin-right: 25px;
+      margin-top: -15px;
+
+      /* border: 2px solid red !important; */
+      /* width: 10px; */
+    }
+  }
+  @media screen and (max-width: 430px) {
+   
+    .dropdown-toggle{
+      margin-right: 25px;
+      margin-top: -8px;
+    }
+  }
+
+  @media screen and (max-width: 576px) {
+    .totalcapacity{
+      /* border: 2px solid red !important; */
+      width: 82%;
+    }
+    .Scannedtickets{
+      width: 82%;
+    }
+    .searchticketnumber{
+      width: 85%;
+    }
+    .adminprofile{
+      /* border: 2px solid red !important; */
+      width: 80% !important;
+    }
+    .adminlogo{
+      width: 100% !important;
+      font-size: 12px;
+      font-weight: 640;
+    }
+    .unknowntickets{
+      width: 82% !important;
+    }
+    .allreadyusedtickets{
+      width: 82% !important;
+    }
+    .localcard{
+      width: 82% !important;
+    }
+    .centralcard{
+      width: 82% !important;
+    }
+    .freedevices{
+      width: 84% !important;
+      margin-top: 4% !important;
+    }
+    .liveactivityundermobilescreen{
+      width: 80% !important;
+      margin-left: 2%  !important;
+    }
+  } 
+
+  @media (min-width: 768px) and (max-width: 1386px) {
+    .adminprofile{
+        height: 10vh !important; /* Optional: Rounded corners */
+    }
+}
+@media screen and (min-width: 1280px) and (max-width: 1920px) and (-webkit-min-device-pixel-ratio: 2) {
+  .adminprofile {
+      height: 20vh !important;
+  }
+}
+@media (min-width: 768px) and (max-width: 992px) {
+  .freedevices {
+    margin-top: 40px !important; /* Adjust as needed */
+  }
+}
+
+
+  
+ 
+  
+
+  
+
+  
+  
+  
+    
